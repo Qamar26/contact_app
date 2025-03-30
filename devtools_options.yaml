@@ -1,3 +1,9 @@
+<<<<<<< HEAD
 description: This file stores settings for Dart & Flutter DevTools.
 documentation: https://docs.flutter.dev/tools/devtools/extensions#configure-extension-enablement-states
 extensions:
+=======
+description: This file stores settings for Dart & Flutter DevTools.
+documentation: https://docs.flutter.dev/tools/devtools/extensions#configure-extension-enablement-states
+extensions:
+>>>>>>> c2972148e54935793e46c4482878d5af5e440d2a
