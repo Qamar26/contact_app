@@ -1,0 +1,2 @@
+D:/contact/contact/android/app/.cxx/Debug/166a732z/x86/CMakeFiles/edit_cache.dir
+D:/contact/contact/android/app/.cxx/Debug/166a732z/x86/CMakeFiles/rebuild_cache.dir

@@ -1,5 +1,4 @@
 import 'package:contactf/Home.dart';
-import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 
 class Splashscreen extends StatelessWidget {
